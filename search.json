@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Proyecto Baldor",
+    "section": "",
+    "text": "1 Compendio de Conocimiento\nEste proyecto busca consolidar en un archivo Quarto todos los snippets necesarios que se considerén útiles para una revisión rápida.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Compendio de Conocimiento</span>"
+    ]
+  },
+  {
+    "objectID": "cap_01.html",
+    "href": "cap_01.html",
+    "title": "2  C#",
+    "section": "",
+    "text": "2.1 Conceptos",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>C#</span>"
+    ]
+  },
+  {
+    "objectID": "cap_01.html#conceptos",
+    "href": "cap_01.html#conceptos",
+    "title": "2  C#",
+    "section": "",
+    "text": "2.1.1 Tipos de datos\n\nFechas\nClases\n\nConstructores\nGet/Set\nMétodos\nLambda\nHerencia\nPolimorfismo\nEncapsulamiento\nAbstracs\nInterface\nPartial\nSealed\nVirtual\nTryCatch\nExceptions\n\nEstructuras\n\nGeneric\nArreglos básicos\n\nEnum\nTupla\n\nArreglos\n\nIEnumerator\nIEnumerable\nList\nQueue\nStack\nDictionary\n\nOperadores ?/!/??\n\n\n\n2.1.2 Control\n\nIf/else\nSwitch/case\nFor\nForeach\n\n\n\n2.1.3 Programación Funcional\n\nDelegados/Func/Action\nLinq\n\n\n\n2.1.4 Manejo de archivos\n\nFileStream\nLogs\n\n\n\n2.1.5 Concurrencia y Paralelismo\n\nTask async/await\nParallel\nPruebas Unitarias\n\n\n\n2.1.6 Principios de Programación\n\nSOLID\n\nResponsabilidad única (SRP)\nAbierto/Cerrado (OCP)\nSubstitución de Liskov (LSP)\nSegregación de Interfaces (ISP)\nInversión de Dependencias (DIP)\n\nDRY\nKISS\n\n\n\n2.1.7 Patrones de Diseño\n\n\n2.1.8 Topics\n\nStopWatch\nBenchmark\nGarbage\nint.TryParse\nNumeros Aleatorios\nPatrones de Diseño\n\nEstrategia\nBuilder",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>C#</span>"
+    ]
+  },
+  {
+    "objectID": "cap_01.html#apps-de-consola",
+    "href": "cap_01.html#apps-de-consola",
+    "title": "2  C#",
+    "section": "2.2 App’s de Consola",
+    "text": "2.2 App’s de Consola\n\nCaptura de texto\nPresentación de resultados\nManejar archivos\n\nCambiar nombre\n\nLeer documentos\ntxt\ncsv\nxls\nBases de datos\n\nAdo\nEntity\n\nApi\nTopics\nExamples\n\nApi Arcgis",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>C#</span>"
+    ]
+  },
+  {
+    "objectID": "cap_01.html#blazor",
+    "href": "cap_01.html#blazor",
+    "title": "2  C#",
+    "section": "2.3 Blazor",
+    "text": "2.3 Blazor\n\nHttp\n\nHttp Factory\n\nApi\n\nMinimal Api\nApi Controller\nJwt\nMiddleware\n\nQuickGrid\nTopics\nExamples\n\nApi Meteoblue",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>C#</span>"
+    ]
+  },
+  {
+    "objectID": "cap_02.html",
+    "href": "cap_02.html",
+    "title": "3  Quarto",
+    "section": "",
+    "text": "3.1 Conceptos",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto</span>"
+    ]
+  },
+  {
+    "objectID": "cap_02.html#conceptos",
+    "href": "cap_02.html#conceptos",
+    "title": "3  Quarto",
+    "section": "",
+    "text": "3.1.1 Crear una web\nPara crear una web sencilla.\n\nCrear main.qmd, Tema_101.md, Cap_2.md\nEditar main.qmd\n\n---\ntitle: \"Título\"\nformat: \n  html:\n    toc: true\n    toc-location: left\n---\n\n# C\\#\n# Quitale los # para usar el codigo:\n#{{&lt; include Tema_101.md &gt;}}\n#{{&lt; include Cap_2.md &gt;}}\n\nEn Pwsh\n\nquarto preview main.qmd --to html\n\nPara públicar en github\n\nquarto render main.qmd --to html\n\nEste es un ejemplo de código en PowerShell\n\nGet-Process | Where-Object {$_.CPU -gt 100}\n\n\n3.1.2 Crear un Book\n\nCrear _quarto.yml\n\n\nMuy importante debe existir el archivo index.qmd y tambien debes especificar los capitulos aquí.\n\nproject:\n  type: book\n\nbook:\n  title: \"Proyecto Baldor\"\n  author: \"Gemini\"\n  chapters:\n    - index.qmd\n    - cap_01.qmd\n    - cap_02.qmd\n\n  downloads: [pdf]\n  sidebar:\n    style: floating\n\nformat:\n  html:\n    theme: cosmo    \n  pdf:\n    documentclass: scrreprt\n\nindex.qmd\n\n\nSolo incluir el nombre del capitulo y una descripción.\n\n# Compendio de Conocimiento\nEsta es una colleción de todos los Snippets.\n\ncap_01.qmd\n\n\nIncluir el nombre del capitulo y los temas a tratar.\n\n# C#\n\n# {{&lt; include /C#/Csharp_101.md &gt;}}\n# {{&lt; include /C#/Csharp_Console.md &gt;}}\n# {{&lt; include /C#/Csharp_Blazor.md &gt;}}\n\nPreview y Render\n\n# quarto preview\n# quarto render\n# quarto render --to html\n# quarto render --to pdf",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto</span>"
+    ]
+  }
+]
